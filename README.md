@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on FullStack Develompent<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently working on FullStack Develompent<br>👯 I’m looking to collaborate with any Software Deveoloment activities<br>🤝My email calvintsepo@gmail.com<br>🌱<br>⚡ Fun fact
 
 
 # 💻 Tech Stack:
